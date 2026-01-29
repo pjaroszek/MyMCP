@@ -1,0 +1,27 @@
+# Build results
+bin/
+obj/
+publish/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/mcp.json
+*.code-workspace
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Local environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
